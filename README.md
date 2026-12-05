@@ -1,11 +1,13 @@
 
 # gAssist (WIP)
 
-### gAssist is a portable device, which connects to your phone and gives you the most important information. It include functions as:
+### gAssist is a portable device, which connects to your phone and gives you the most important information. It includes functions as:
 
 * Reading notifications from smartphone
 * Taking pictures from the smartphone using gAssist (Remote Camera Shutter)
 * Controlling media, running on the phone (Media Controller with previous track, play/pause and next track)
+* Controlling presentations (Presentation controller with Previous slide, next slide, start and end slideshow)
+* Control volume (Volume Control)
 * ...more in future versions
 
 ## Description
@@ -14,7 +16,7 @@
  - It will have a 3D printed enclosure which is going to be portable and small, so you can hide it in your pocket.
 
 ## BOM (Bill of Materials)
- - 1pcs ESP32-C3 (Other ESP32s could be used probably, but I haven't tested yet)
+ - 1pcs ESP32-C3-Super-Mini (Other ESP32s could be used probably, but I haven't tested yet)
  - 1 pcs SSD1306 0.96inch OLED display
  - 5pcs push-buttons
  - 1 pcs custom PCB or breadboard
@@ -27,9 +29,9 @@
  - ESP32-ANCS library is modified for the use of this project and is provided as a ZIP in the repo
 
 ## Planned implementations
- - Presentation controller
- - Volume control
  - Notifications on Android
+ - Lock/Unlock switch
+ - BLE connection manager (Control paired devices and switch connected device)
 
 ## Screenshots of the project
 
@@ -44,7 +46,6 @@
 ### Overview of menus
 * https://youtu.be/tBosUBp-U7k
    
-
 ### Overview of notifcation menu
 *  https://youtu.be/h5D4cYwPhq4
 
@@ -54,4 +55,14 @@
 ### Demo of remote camera shutter
 * https://youtu.be/_CQfvp7ikwA
 
+### Overview of new functionalities added to gAssist (Volume control and Presentation Control)
+* https://youtu.be/w5ZUXPo0fjg
+
+### Demo of presentation control on gAssist
+* https://youtu.be/Z9RXJxisC2w
+
+### Compiled binary of latest working version 
+* https://github.com/PetrovGD/gAssist/releases/download/releases/firmware.bin
+
 ## The enclosure of gAssist is still unfinished so it's not uploaded here. 
+
