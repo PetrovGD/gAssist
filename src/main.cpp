@@ -37,6 +37,9 @@ int previousMenu=0;
 int avaliableOptions = 0; //Used to know how many options are avaliable in the menu
 int page=0;
 int indexOfCallingNotification=0;
+long timeStarted;
+long currentTime;
+bool idle=false;
 
 string menuItems[2][4] = {{"Notifications", "Camera Shutter", "Media control", "Presentation Mode"}}; //Items to a menu. When used menuItems[menu][itemId]
 
@@ -470,8 +473,17 @@ void loop() {
     buttonDown.update();
   if(!advertiseAgain) notifications.startAdvertising();
   updateDisplay(); //Refresh the display's buffer
-  if(buttonEnter.pressed()){
+  if(idle){
+    display.dim(true);
+    timeStarted=millis();
 
+  }else {
+    currentTime=millis();
+    display.dim(false);
+    if((currentTime-timeStarted)>=30000) idle=true;
+  }
+  if(buttonEnter.pressed()){
+    idle=false;
     switch(activeMenu){
       case 0:
          // activeMenu=menuSelector[activeMenu][selectedItem];
@@ -512,13 +524,14 @@ void loop() {
   }
    // delay(100); 
   }else if( buttonUp.pressed()){
+    idle=false;
    if(selectedItem>0 && selectedItem<=avaliableOptions && activeMenu!=5){
     if(selectedItem%2==0 && selectedItem!=0) page--;
      if(activeMenu!=2) selectedItem=selectedItem-1;
     }
    // delay(100);
   }else if( buttonDown.pressed()){
-
+    idle=false;
    // ( selectedItem>1 ? selectedItem++ : selectedItem--);
     if(selectedItem>=0 && selectedItem<avaliableOptions-1 && activeMenu!=5){
       if(selectedItem%2!=0 && selectedItem!=0) page++;
@@ -527,10 +540,10 @@ void loop() {
     }
     //delay(100);
   }else if( buttonLeft.pressed()){
-
+    idle=false;
    // ( selectedItem>1 ? selectedItem++ : selectedItem--);
     if(activeMenu>0 && activeMenu!=3 && activeMenu!=4 && activeMenu!=5 && activeMenu!=6){
-       activeMenu==0;
+       activeMenu--;
         page=0;
         selectedItem=0;
     }
@@ -539,7 +552,7 @@ void loop() {
     }
   }
   else if( buttonRight.pressed()){
-
+    idle=false;
    // ( selectedItem>1 ? selectedItem++ : selectedItem--);
         
      if(selectedItem>=0 && selectedItem<avaliableOptions-1 && activeMenu==5){ 
