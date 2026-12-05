@@ -1,6 +1,6 @@
-﻿Item Name;Description;Qty;Price;Source;Example link
-ESP32-C3-Super-Mini;Microcontroller;1; € 3,13 ;Aliexpress or similiar;https://www.aliexpress.com/item/1005012631245655.html
-SSD1306 0.96inch OLED display with I2C;Display;1; € 1,34 ;Aliexpress or similiar;https://www.aliexpress.com/item/1005006672831603.html
-Push Buttons;Buttons to control the device;5; € 1,86 ;Aliexpress or similiar;https://www.aliexpress.com/item/1005004971266223.html
-Breadboard or a custom PCB;For connecting all items together;1; € 1,46 ;Aliexpress or similiar;https://www.aliexpress.com/item/1005007113555303.html
-3D printer enclosure (optional, but recommended);For protecting the internal parts;1;;Self-made or with a 3d printing service;
+Item Name,Description,Qty,Price,Source,Example link
+ESP32-C3-Super-Mini,Microcontroller,1,"€ 3,13",Aliexpress or similar,https://www.aliexpress.com/item/1005012631245655.html
+SSD1306 0.96inch OLED display with I2C,Display,1,"€ 1,34",Aliexpress or similar,https://www.aliexpress.com/item/1005006672831603.html
+Push Buttons,Buttons to control the device,5,"€ 1,86",Aliexpress or similar,https://www.aliexpress.com/item/1005004971266223.html
+Breadboard or a custom PCB,For connecting all items together,1,"€ 1,46",Aliexpress or similar,https://www.aliexpress.com/item/1005007113555303.html
+"3D printer enclosure (optional, but recommended)",For protecting the internal parts,1,,Self-made or with a 3d printing service,
