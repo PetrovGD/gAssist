@@ -8,6 +8,7 @@
 * Controlling media, running on the phone (Media Controller with previous track, play/pause and next track)
 * Controlling presentations (Presentation controller with Previous slide, next slide, start and end slideshow)
 * Control volume (Volume Control)
+* Screen timeout function to dim display
 * ...more in future versions
 
 ## Description
