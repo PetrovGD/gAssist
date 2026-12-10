@@ -21,6 +21,8 @@
  - 1 pcs SSD1306 0.96inch OLED display
  - 5pcs push-buttons
  - 1 pcs custom PCB or breadboard
+ - 8pcs M2x3mm Screw (optional, only for the enclosure)
+ - 4pcs Heat-set inserts for M2 Screw (optional, only for the enclosure)
 
 ## Short build guide
  - You can use the schematic below to connect the parts together on a breadboard
