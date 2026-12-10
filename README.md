@@ -65,5 +65,4 @@
 ### Compiled binary of latest working version 
 * https://github.com/PetrovGD/gAssist/releases/download/releases/firmware.bin
 
-## The enclosure of gAssist is still unfinished so it's not uploaded here. 
-
+## The enclosure of gAssist is still only a prototype and will be polished further in future commits.
