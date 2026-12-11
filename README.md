@@ -44,6 +44,15 @@
 ### Schematic
 ![Screenshot of the schematic design](https://raw.githubusercontent.com/PetrovGD/gAssist/refs/heads/master/schematic.png)
 
+### Enclosure Top View
+<img width="413" height="595" alt="Screenshot 2026-12-11 at 20 44 28" src="https://github.com/user-attachments/assets/a8803a0a-5a08-49cf-9510-5f6608138ffc" />
+
+### Enclosure Back View
+<img width="507" height="510" alt="Screenshot 2026-12-11 at 20 45 01" src="https://github.com/user-attachments/assets/9d943ab9-0af7-49c4-9b7d-b7765dfb4237" />
+
+### Enclosure Side View
+<img width="1920" height="1080" alt="model" src="https://github.com/user-attachments/assets/c02b1400-529f-491e-a79b-ac65b3f6240d" />
+
 ## Demo of the project
 
 ### Overview of menus
